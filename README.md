@@ -3,6 +3,7 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Docker Build and Test](https://github.com/madushika-dilshari/CodeAlpha_DockerWebServer/actions/workflows/docker-build.yml/badge.svg)
 
 A simple static web page served by **Nginx** inside a **Docker** container.
 Built as **Task 4** of the **CodeAlpha DevOps Internship**.
